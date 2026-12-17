@@ -8,7 +8,6 @@ ehthumbs.db
 Thumbs.db
 
 # Editor directories and files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -43,7 +42,7 @@ node_modules/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # Local Netlify folder
 .netlify
+config.bat
